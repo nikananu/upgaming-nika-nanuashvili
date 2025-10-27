@@ -1,14 +1,5 @@
 using BookCatalogApi.Models;
 
-// ================================================
-// Upgaming Tech Challenge — Book Catalog API
-// Author: [Your Name]
-// Description:
-// This minimal API demonstrates a simple in-memory
-// Book Catalog system built with ASP.NET Core.
-// It includes CRUD operations, validation, and
-// Swagger for visualization.
-// ================================================
 
 // ================================================
 // Configure application and enable Swagger
@@ -50,7 +41,7 @@ var _books = new List<Book>
 // ================================================
 
 // ------------------------------------------------
-// A. GET /api/books — Get all books with author names
+// A. GET /api/books â€” Get all books with author names
 // ------------------------------------------------
 app.MapGet("/api/books", () =>
 {
@@ -71,7 +62,7 @@ app.MapGet("/api/books", () =>
 });
 
 // ------------------------------------------------
-// B. GET /api/authors/{id}/books — Get all books by a specific author
+// B. GET /api/authors/{id}/books â€” Get all books by a specific author
 // ------------------------------------------------
 app.MapGet("/api/authors/{id}/books", (int id) =>
 {
@@ -93,7 +84,7 @@ app.MapGet("/api/authors/{id}/books", (int id) =>
 });
 
 // ------------------------------------------------
-// C. POST /api/books — Add a new book (with validation)
+// C. POST /api/books â€” Add a new book (with validation)
 // ------------------------------------------------
 app.MapPost("/api/books", (Book newBook) =>
 {
@@ -128,7 +119,7 @@ app.MapPost("/api/books", (Book newBook) =>
 
 /* 
 ------------------------------------------------
-D. PUT /api/books/{id} — Update existing book
+D. PUT /api/books/{id} â€” Update existing book
 ------------------------------------------------
 Note:
 Swagger shows 'id' twice (in path and body) because the Book model includes an ID property.
